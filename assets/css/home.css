@@ -11,6 +11,7 @@ a:hover{text-decoration-thickness:2px}
 h1,h2,h3,p,ul{margin:0}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:20px}
 nav a{color:var(--ink);text-decoration:none;padding-block:9px;font-size:16px}
+nav .off{color:var(--soft);opacity:.6;padding-block:9px;font-size:16px;cursor:default}
 nav a:hover{color:var(--link)}
 nav a:first-child{font-weight:650;margin-right:auto}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px);gap:clamp(32px,7vw,96px);align-items:center;padding-block:clamp(24px,5vw,64px) clamp(48px,7vw,88px)}
